@@ -2,7 +2,7 @@ FROM ghcr.io/containerbase/base:15.1.41@sha256:e396a197adf5bd64f2905bc8c567999b2
 
 # required to test composer
 # renovate: datasource=github-releases packageName=containerbase/php-prebuild
-RUN install-tool php 8.6.0
+RUN install-tool php 8.6.1
 
 ENTRYPOINT [ "dumb-init", "--", "builder.sh" ]
 
